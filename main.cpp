@@ -38,6 +38,7 @@ int main()
      cout << count << " people can get driver license and " << size_for_ages_vector - count << " people can't" <<endl;
      int size = cars.size();
      cout << "The length of cars vector is: " << size << endl;
+     cout << "This stupid line is typed on neovim and i struggled a lot" << endl;
      
      return 0;
 }
